@@ -1,0 +1,13 @@
+* assign(2)
+* add(2)
+* subtract(2)
+* log(1)
+* def(..) - Note that there is an optional final argument that denotes the function arity, for readability only
+* repeat(..)
+* eQ(2)
+* eq(2)
+* if(..)
+* and(2)
+* or(2)
+* neg(2)
+* modulo(2)
